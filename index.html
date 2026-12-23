@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aliança Digital | Inclusão e Equidade de Gênero na Tecnologia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
+
+  <!-- Cabeçalho -->
+  <header class="header">
+    <div class="container header-content">
+      <a href="#" class="logo" aria-label="Aliança Digital Página Inicial">
+        Aliança<span>Digital</span>
+      </a>
+      <nav aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="#sobre">Sobre o Projeto</a></li>
+          <li><a href="#trilhas">Trilhas</a></li>
+          <li><a href="#oportunidades">Oportunidades</a></li>
+          <li><a href="#feedback">Avaliar / Feedback</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <!-- Banner Principal (Hero) -->
+    <section class="hero">
+      <div class="container">
+        <span class="badge">ODS 5 • Igualdade de Gênero</span>
+        <h1>Inclusão, respeito e equidade de oportunidades na tecnologia.</h1>
+        <p>
+          Uma plataforma aberta e acessível para apoiar mulheres e grupos sub-representados
+          nos estudos, na transição de carreira e no mercado de Tecnologia da Informação.
+        </p>
+        <div class="hero-actions">
+          <a href="#trilhas" class="btn btn-primary">Explorar Trilhas</a>
+          <a href="#feedback" class="btn btn-outline">Deixar Feedback</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre / Princípios -->
+    <section id="sobre" class="section">
+      <div class="container">
+        <h2 class="section-title">Por que a Aliança Digital existe?</h2>
+        <p class="section-subtitle">
+          Alinhado ao <strong>ODS 5 da ONU</strong>, este projeto extensionista busca reduzir
+          barreiras de entrada na área computacional, oferecendo informação clara, gratuita e
+          acessível segundo os 7 Princípios do Desenho Universal.
+        </p>
+
+        <div class="grid-3">
+          <article class="card">
+            <h3>Acesso Igualitário</h3>
+            <p>Conteúdos organizados em linguagem simples para iniciantes e estudantes, sem jargões desnecessários.</p>
+          </article>
+          <article class="card">
+            <h3>Design Adaptável</h3>
+            <p>Interface responsiva para celular e computador, com alto contraste e navegação por teclado.</p>
+          </article>
+          <article class="card">
+            <h3>Comunidade Segura</h3>
+            <p>Curadoria de iniciativas, comunidades de apoio e vagas afirmativas que promovem o respeito.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trilhas de Estudo -->
+    <section id="trilhas" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Trilhas de Aprendizagem</h2>
+        <p class="section-subtitle">Filtre os recursos gratuitos por área de interesse:</p>
+
+        <div class="filter-bar" role="group" aria-label="Filtrar trilhas por categoria">
+          <button class="filter-btn active" data-filter="todos">Todas</button>
+          <button class="filter-btn" data-filter="logica">Lógica</button>
+          <button class="filter-btn" data-filter="frontend">Front-end</button>
+          <button class="filter-btn" data-filter="backend">Back-end</button>
+          <button class="filter-btn" data-filter="carreira">Carreira</button>
+        </div>
+
+        <div id="lista-trilhas" class="grid-3">
+          <!-- Os cards são renderizados dinamicamente pelo script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Oportunidades e Comunidades -->
+    <section id="oportunidades" class="section">
+      <div class="container">
+        <h2 class="section-title">Comunidades e Oportunidades</h2>
+        <p class="section-subtitle">
+          Iniciativas gratuitas que incentivam a equidade de gênero no ecossistema de TI:
+        </p>
+        <div class="grid-2">
+          <article class="card">
+            <h3>Programaria</h3>
+            <p>Comunidade voltada para empoderar mulheres através da tecnologia, com cursos, eventos e conteúdos introdutórios.</p>
+            <a href="https://www.programaria.org/" target="_blank" rel="noopener noreferrer" class="card-link">Acessar iniciativa &rarr;</a>
+          </article>
+          <article class="card">
+            <h3>WoMakersCode</h3>
+            <p>Instituição sem fins lucrativos que oferece bootcamps gratuitos, mentorias e apoio para inserção no mercado.</p>
+            <a href="https://womakerscode.org/" target="_blank" rel="noopener noreferrer" class="card-link">Acessar iniciativa &rarr;</a>
+          </article>
+          <article class="card">
+            <h3>PyLadies Brasil</h3>
+            <p>Grupo internacional focado em ajudar mais mulheres a se tornarem participantes ativas da comunidade Python.</p>
+            <a href="https://brasil.pyladies.com/" target="_blank" rel="noopener noreferrer" class="card-link">Acessar iniciativa &rarr;</a>
+          </article>
+          <article class="card">
+            <h3>Reprograma</h3>
+            <p>Iniciativa de impacto social que foca em ensinar programação para mulheres em situação de vulnerabilidade.</p>
+            <a href="https://reprograma.com.br/" target="_blank" rel="noopener noreferrer" class="card-link">Acessar iniciativa &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feedback e Comprovação (Fluxo de Dados) -->
+    <section id="feedback" class="section section-alt">
+      <div class="container form-container">
+        <h2 class="section-title">Deixe seu Feedback</h2>
+        <p class="section-subtitle">
+          Sua opinião ajuda a melhorar este projeto extensionista e valida o impacto na comunidade!
+        </p>
+
+        <form id="form-feedback" class="feedback-form" novalidate>
+          <div class="form-group">
+            <label for="nome">Seu nome</label>
+            <input type="text" id="nome" name="nome" placeholder="Ex.: Ana Silva" required>
+            <small class="error-msg" id="erro-nome"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="perfil">Você atua ou estuda como:</label>
+            <select id="perfil" name="perfil" required>
+              <option value="">Selecione uma opção</option>
+              <option value="Estudante">Estudante</option>
+              <option value="Iniciante em TI">Iniciante em transição para TI</option>
+              <option value="Profissional">Profissional da área</option>
+              <option value="Comunidade">Membro da comunidade externa</option>
+            </select>
+            <small class="error-msg" id="erro-perfil"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="mensagem">O que achou da plataforma?</label>
+            <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte se as trilhas e informações foram úteis..." required></textarea>
+            <small class="error-msg" id="erro-mensagem"></small>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Enviar Feedback</button>
+          <p id="status-msg" class="status-msg" role="status" aria-live="polite"></p>
+        </form>
+
+        <!-- Registro recente (ajuda a demonstrar fluxo de dados no vídeo!) -->
+        <div class="registro-box">
+          <h3>Registros de Acesso e Feedback nesta sessão</h3>
+          <ul id="lista-registros" class="registro-list">
+            <li class="empty-msg">Nenhum feedback registrado ainda nesta sessão.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p><strong>Aliança Digital</strong> — Projeto de Atividade Extensionista II (UNINTER)</p>
+      <p>Desenvolvido por Gabriella Vilela Santos da Silva • Alinhado ao ODS 5 (Igualdade de Gênero) e ao Desenho Universal.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
